@@ -24,8 +24,6 @@
 
 <div align='center'>
 
-**Game development and code**
-
 <img src='https://skillicons.dev/icons?i=unreal' height='46' alt='Unreal Engine' />
 <img width='10' />
 <img src='assets/blueprints.svg' height='46' alt='Blueprints' />
@@ -42,18 +40,9 @@
 <img width='10' />
 <img src='https://skillicons.dev/icons?i=visualstudio' height='46' alt='Visual Studio' />
 
-**3D, animation, and motion**
-
 <img src='https://skillicons.dev/icons?i=blender' height='46' alt='Blender' />
 <img width='10' />
 <img src='https://skillicons.dev/icons?i=ae' height='46' alt='After Effects' />
-<img width='10' />
-
-**Workflow**
-
-<img src='https://skillicons.dev/icons?i=git' height='46' alt='Git' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=github' height='46' alt='GitHub' />
 
 </div>
 
@@ -65,8 +54,3 @@
   </picture>
 </p>
 
-<div align='center'>
-
-**Break it down. Build it back better.**
-
-</div>
