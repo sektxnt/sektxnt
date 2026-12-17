@@ -1,6 +1,6 @@
 <div align='center'>
 
-<h1 align='center'>sektxnt</h1>
+<h1 align='center'>⛧ SEKTXNT / experienced coder</h1>
 
 [![Reverse Engineering](https://img.shields.io/badge/Reverse-Engineering-ff3750?style=for-the-badge)](https://github.com/sektxnt)
 [![3D Artist](https://img.shields.io/badge/3D-Artist-7c3aed?style=for-the-badge)](https://github.com/sektxnt)
@@ -33,6 +33,16 @@
 <img src='https://skillicons.dev/icons?i=cs' height='46' alt='C#' />
 <img width='10' />
 <img src='https://skillicons.dev/icons?i=lua' height='46' alt='Lua' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=js' height='46' alt='JavaScript' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=ts' height='46' alt='TypeScript' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=swift' height='46' alt='Swift' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=cloudflare' height='46' alt='Cloudflare' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=xcode' height='46' alt='Xcode' />
 <img width='10' />
 <img src='https://skillicons.dev/icons?i=py' height='46' alt='Python' />
 <img width='10' />
