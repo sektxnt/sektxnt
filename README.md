@@ -1,8 +1,6 @@
 <div align='center'>
 
-<img src='assets/banner.svg' width='100%' alt='sektxnt banner' />
-
-### I take games apart, rebuild their characters, rig them, animate them, and ship tools inside Unreal Engine.
+<h1 align='center'>sektxnt</h1>
 
 [![Reverse Engineering](https://img.shields.io/badge/Reverse-Engineering-ff3750?style=for-the-badge)](https://github.com/sektxnt)
 [![3D Artist](https://img.shields.io/badge/3D-Artist-7c3aed?style=for-the-badge)](https://github.com/sektxnt)
@@ -55,43 +53,6 @@
 <img src='https://skillicons.dev/icons?i=github' height='46' alt='GitHub' />
 
 </div>
-
-## Featured project
-
-<div align='center'>
-
-### [Sektxnt Recording](https://github.com/sektxnt/SektxntRecording)
-
-<a href='https://github.com/sektxnt/SektxntRecording'>
-  <img src='https://raw.githubusercontent.com/sektxnt/SektxntRecording/main/docs/assets/demo.gif' width='760' alt='Sektxnt Recording demo' />
-</a>
-
-**Unreal Engine 5.3 viewport recording at 1920x1440, 60 FPS, and 60 Mbit/s.**
-
-GPU NV12 conversion, game audio, Blueprint control, open source code, and a ready-to-install Win64 build.
-
-[![Open the repository](https://img.shields.io/badge/Open-Repository-ff3750?style=for-the-badge&logo=github)](https://github.com/sektxnt/SektxntRecording)
-[![Download the plugin](https://img.shields.io/badge/Download-Plugin-0E1128?style=for-the-badge&logo=unrealengine)](https://github.com/sektxnt/SektxntRecording/releases/latest)
-
-</div>
-
-## GitHub activity
-
-<p align='center'>
-  <img src='https://github-readme-stats-fast.vercel.app/api?username=sektxnt&theme=tokyonight&show_icons=true&hide_border=true&count_private=true' alt='sektxnt GitHub stats' />
-</p>
-
-<p align='center'>
-  <img src='https://streak-stats.demolab.com?user=sektxnt&theme=tokyonight&hide_border=true' alt='sektxnt GitHub streak' />
-</p>
-
-<p align='center'>
-  <picture>
-    <source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake-dark.svg' />
-    <source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake.svg' />
-    <img alt='sektxnt contribution snake' src='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake.svg' />
-  </picture>
-</p>
 
 <div align='center'>
 
