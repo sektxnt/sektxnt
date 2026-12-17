@@ -82,7 +82,7 @@ GPU NV12 conversion, game audio, Blueprint control, open source code, and a read
 </p>
 
 <p align='center'>
-  <img src='https://github-profile-trophy-tawny.vercel.app/?username=sektxnt&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7' alt='sektxnt GitHub trophies' />
+  <img src='https://streak-stats.demolab.com?user=sektxnt&theme=tokyonight&hide_border=true' alt='sektxnt GitHub streak' />
 </p>
 
 <p align='center'>
