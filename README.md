@@ -28,7 +28,13 @@
 
 <img src='https://skillicons.dev/icons?i=unreal' height='46' alt='Unreal Engine' />
 <img width='10' />
+<img src='assets/blueprints.svg' height='46' alt='Blueprints' />
+<img width='10' />
 <img src='https://skillicons.dev/icons?i=cpp' height='46' alt='C++' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=cs' height='46' alt='C#' />
+<img width='10' />
+<img src='https://skillicons.dev/icons?i=lua' height='46' alt='Lua' />
 <img width='10' />
 <img src='https://skillicons.dev/icons?i=py' height='46' alt='Python' />
 <img width='10' />
@@ -42,9 +48,6 @@
 <img width='10' />
 <img src='https://skillicons.dev/icons?i=ae' height='46' alt='After Effects' />
 <img width='10' />
-<img src='https://skillicons.dev/icons?i=pr' height='46' alt='Premiere Pro' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=ps' height='46' alt='Photoshop' />
 
 **Workflow**
 
@@ -53,6 +56,14 @@
 <img src='https://skillicons.dev/icons?i=github' height='46' alt='GitHub' />
 
 </div>
+
+<p align='center'>
+  <picture>
+    <source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake-dark.svg' />
+    <source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake.svg' />
+    <img alt='sektxnt contribution snake' src='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake.svg' />
+  </picture>
+</p>
 
 <div align='center'>
 

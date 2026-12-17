@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96' role='img' aria-label='Blueprints'>
+  <rect x='4' y='4' width='88' height='88' rx='18' fill='#0b3d91'/>
+  <rect x='4' y='4' width='88' height='88' rx='18' fill='none' stroke='#38bdf8' stroke-width='3'/>
+  <path d='M31 31 C48 31 48 65 65 65' fill='none' stroke='#f8fafc' stroke-width='5' stroke-linecap='round'/>
+  <path d='M31 65 C45 65 51 48 65 48' fill='none' stroke='#7dd3fc' stroke-width='4' stroke-linecap='round' opacity='0.85'/>
+  <rect x='16' y='20' width='24' height='22' rx='6' fill='#123f73' stroke='#f8fafc' stroke-width='3'/>
+  <rect x='16' y='54' width='24' height='22' rx='6' fill='#123f73' stroke='#7dd3fc' stroke-width='3'/>
+  <rect x='58' y='38' width='24' height='28' rx='6' fill='#155e9c' stroke='#f8fafc' stroke-width='3'/>
+  <circle cx='40' cy='31' r='4' fill='#ffffff'/>
+  <circle cx='40' cy='65' r='4' fill='#ffffff'/>
+  <circle cx='58' cy='48' r='4' fill='#ffffff'/>
+  <circle cx='58' cy='65' r='4' fill='#ffffff'/>
+</svg>
