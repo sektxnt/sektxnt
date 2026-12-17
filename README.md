@@ -10,51 +10,45 @@
 
 </div>
 
-## What I do
+###
 
-| Direction | Focus |
-|---|---|
-| **Reverse engineering** | Game assets, formats, animation data, and the hidden structure behind finished builds |
-| **3D art** | Character models, clean topology, materials, and production-ready assets |
-| **Rigging** | Character skeletons, controls, deformation, and animation-ready setups |
-| **Animation** | Character motion, emotes, montage work, timing, and in-engine playback |
-| **Unreal development** | Blueprint gameplay systems, editor tools, runtime plugins, and recording pipelines |
-
-## Toolbox
-
-<div align='center'>
-
-<img src='https://skillicons.dev/icons?i=unreal' height='46' alt='Unreal Engine' />
-<img width='10' />
-<img src='assets/blueprints.svg' height='46' alt='Blueprints' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=cpp' height='46' alt='C++' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=cs' height='46' alt='C#' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=lua' height='46' alt='Lua' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=js' height='46' alt='JavaScript' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=ts' height='46' alt='TypeScript' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=swift' height='46' alt='Swift' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=cloudflare' height='46' alt='Cloudflare' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=xcode' height='46' alt='Xcode' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=py' height='46' alt='Python' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=vscode' height='46' alt='Visual Studio Code' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=visualstudio' height='46' alt='Visual Studio' />
-
-<img src='https://skillicons.dev/icons?i=blender' height='46' alt='Blender' />
-<img width='10' />
-<img src='https://skillicons.dev/icons?i=ae' height='46' alt='After Effects' />
-
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=unreal" height="40" alt="Unreal Engine" />
+  <img width="12" />
+  <img src="assets/blueprints.svg" height="40" alt="Blueprints" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=lua" height="40" alt="Lua" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=js" height="40" alt="JavaScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="TypeScript" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=swift" height="40" alt="Swift" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cloudflare" height="40" alt="Cloudflare" />
 </div>
+
+###
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=xcode" height="40" alt="Xcode" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="Visual Studio Code" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=visualstudio" height="40" alt="Visual Studio" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=blender" height="40" alt="Blender" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=ae" height="40" alt="After Effects" />
+</div>
+
+###
 
 <p align='center'>
   <picture>
