@@ -57,19 +57,3 @@
     <img alt='sektxnt contribution snake' src='https://raw.githubusercontent.com/sektxnt/sektxnt/output/github-contribution-grid-snake.svg' />
   </picture>
 </p>
-
-###
-
-<h2 align='center'>Featured project</h2>
-
-<div align='center'>
-
-### [sektxnt vk music](https://github.com/sektxnt/sektxnt-vk-music)
-
-**VK Музыка и Видео для ПК без рекламы + скачивание любого трека в один клик**
-
-[![sektxnt vk music](https://github.com/sektxnt/sektxnt-vk-music/raw/main/screenshots/main.png)](https://github.com/sektxnt/sektxnt-vk-music)
-
-[**Скачать для Windows**](https://github.com/sektxnt/sektxnt-vk-music/releases/latest/download/sektxnt-music.exe) · [Исходники](https://github.com/sektxnt/sektxnt-vk-music) · [Туториал](https://github.com/sektxnt/sektxnt-vk-music/blob/main/TUTORIAL.md)
-
-</div>
